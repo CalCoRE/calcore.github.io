@@ -9,6 +9,24 @@ nav:
 
 {% include section.html %}
 
+<div style="display: flex; justify-content: center;">
+    {%
+    include figure.html
+    image="images/people/team/games.jpeg"
+    caption=""
+  %} 
+    {%
+    include figure.html
+    image="images/people/team/bay.jpg"
+    caption=""
+  %} 
+    {%
+    include figure.html
+    image="images/people/team/pickleball.jpeg"
+    caption=""
+  %}
+</div>
+
 {% include list.html data="members" component="portrait" filter="role != 'alumni'" %}
 
 {% include section.html %}
@@ -20,7 +38,3 @@ nav:
 {% include section.html background="images/background.jpg" dark=true %}
 
 Our research is done in close partnership with school districts, teachers, and university researchers. We welcome inquiries from scholars, educators, and organizations interested in collaborating with us on learning sciences research and STEM design.
-
-{% include section.html %}
-
-{% include grid.html style="square" content=content %}
