@@ -5,8 +5,6 @@ nav:
   tooltip: About our team
 ---
 
-# {% include icon.html icon="fa-solid fa-users" %}Team
-
 {% include section.html %}
 
 <div style="display: flex; justify-content: center;">
@@ -14,18 +12,31 @@ nav:
     include figure.html
     image="images/people/team/games.jpeg"
     caption=""
+    height="250px"
   %} 
     {%
     include figure.html
     image="images/people/team/bay.jpg"
     caption=""
+    height="250px"
   %} 
     {%
     include figure.html
     image="images/people/team/pickleball.jpeg"
     caption=""
+    height="250px"
+  %}
+    {%
+    include figure.html
+    image="images/people/team/team-aera.jpg"
+    caption=""
+    height="250px"
   %}
 </div>
+
+# {% include icon.html icon="fa-solid fa-users" %}Team
+
+{% include section.html %}
 
 {% include list.html data="members" component="portrait" filter="role != 'alumni'" %}
 
